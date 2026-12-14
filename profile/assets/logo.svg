@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="116" ry="116" fill="#0A0A0C"/>
+  <g transform="rotate(-11.5 256 270) translate(-10 0)">
+    <path fill="#FFFFFF" fill-rule="evenodd" d="M 148 318 L 148 134 A 38 38 0 0 1 224 134 L 224 210.5 A 114 114 0 1 1 148 318 Z M 264 268 A 42 50 0 1 0 264 368 A 42 50 0 1 0 264 268 Z"/>
+  </g>
+  <path fill="#CCFF00" d="M 380 68 Q 391 136 456 150 Q 391 164 380 232 Q 369 164 304 150 Q 369 136 380 68 Z"/>
+</svg>
