@@ -4,50 +4,52 @@
 
 # biubiu
 
-**无限画布设计工具 — 搞定任何可以设计的东西**
+**Infinite-canvas design tool — design anything that can be designed**
 
-[官网](https://heybiubiu.dev) · [主仓库](https://github.com/heybiubiu-dev/heybiubiu) · [联系](mailto:support@heybiubiu.dev)
+[Website](https://heybiubiu.dev) · [Repository](https://github.com/heybiubiu-dev/heybiubiu) · [Contact](mailto:support@heybiubiu.dev)
+
+<sub>**English** · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [Français](README.fr.md) · [Español](README.es.md) · [Português (BR)](README.pt-BR.md) · [Čeština](README.cs.md) · [Bahasa Indonesia](README.id.md)</sub>
 
 </div>
 
 ---
 
-## 是什么
+## What it is
 
-biubiu 把 AI 与人放进同一张无限画布：同一个项目里，设计规范、组件库和多件成品各自成画布，彼此共享同一套 tokens 与组件定义。
+biubiu puts AI and people on the same infinite canvas. Inside one project the design tokens, the component library and every deliverable live on their own canvas while sharing one set of tokens and component definitions.
 
-「做得好不好」不看功能数量，也不看模型自评分，只看设计质量律的机检结果——领域基准集 + 可机检指标 + 钉死版本的视觉模型 rubric 原始评分与截图。
+Whether a result is any good is not decided by feature counts or by a model grading itself — it is decided by the design quality law: per-domain benchmark sets, machine-checkable metric JSON, and pinned-version visual rubric scores with screenshots.
 
-## 能做什么
+## What you can build
 
-| 领域 | 产出 |
+| Domain | Output |
 |---|---|
-| 界面设计 | App / Web 界面与交互稿 |
-| 演示 | 幻灯片 |
-| 平面 | 海报、社媒图、品牌与 Logo |
-| 插画 | 矢量 / 位图插画 |
-| 印刷与包装 | 印刷品、包装设计 |
-| 空间与图纸 | 室内 / 建筑图纸 |
+| Interface design | App / Web UI and interaction specs |
+| Presentations | Slide decks |
+| Graphics | Posters, social visuals, brand marks and logos |
+| Illustration | Vector and raster illustration |
+| Print & packaging | Print collateral, packaging design |
+| Space & drawings | Interior and architectural drawings |
 
-## 仓库
+## Repositories
 
-| 仓库 | 说明 |
+| Repository | Description |
 |---|---|
-| [heybiubiu-dev/heybiubiu](https://github.com/heybiubiu-dev/heybiubiu) | 产品主仓库（Monorepo，32 个 workspace 包） |
+| [heybiubiu-dev/heybiubiu](https://github.com/heybiubiu-dev/heybiubiu) | Product monorepo (32 workspace packages) |
 
-## 技术栈
+## Tech stack
 
-- **桌面端**：Electron + React + 自研画布引擎（`@biubiu/canvas`、`@biubiu/canvas-skia`）
-- **Web / 管理台**：UmiJS + Tailwind v4 + Ant Design Pro
-- **服务端**：Hono + Zod OpenAPI，MySQL 8 + Prisma
-- **无头与集成**：`@biubiu/cli`（stdio MCP 服务器 `biubiu`）
+- **Desktop**: Electron + React + in-house canvas engine (`@biubiu/canvas`, `@biubiu/canvas-skia`)
+- **Web / admin**: UmiJS + Tailwind v4 + Ant Design Pro
+- **Backend**: Hono + Zod OpenAPI, MySQL 8 + Prisma
+- **Headless & integrations**: `@biubiu/cli` (stdio MCP server `biubiu`)
 
-## 品牌
+## Brand
 
-- 主色：墨黑 `#0A0A0C` + 荧光青柠 `#CCFF00`
-- 命名：产品名统一写作 `biubiu`；npm 包域 `@biubiu/*`、自定义协议 `biubiu://`、配置目录 `~/.biubiu/`、MCP 服务器 `biubiu`
-- 图标资产见 [`assets/`](assets)
+- Colors: ink black `#0A0A0C` with lime `#CCFF00`
+- Naming: the product is written `biubiu` everywhere — npm scope `@biubiu/*`, custom protocol `biubiu://`, config directory `~/.biubiu/`, MCP server `biubiu`
+- Icon assets live in [`assets/`](assets)
 
 ---
 
-<sub>biubiu 当前为开发版本，尚未正式上线。</sub>
+<sub>biubiu is a development build and has not been publicly released yet.</sub>
